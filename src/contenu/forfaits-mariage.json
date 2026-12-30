@@ -1,0 +1,301 @@
+[
+ {
+  "cle": "mariage-essentiel",
+  "nom": "Pack Essentiel",
+  "nomEn": "Essential package",
+  "pourQui": "L’essentiel pour immortaliser votre plus belle journée",
+  "pourQuiEn": "The essentials to capture your most beautiful day",
+  "prix": 990,
+  "unite": "seance",
+  "famille": "mariage",
+  "recommandee": false,
+  "contenu": [
+   {
+    "texte": "Du matin jusqu’à 22h",
+    "texteEn": "From morning until 10 pm",
+    "detail": "Présence tout au long de votre journée pour capturer chaque moment important.",
+    "detailEn": "With you all day long to capture every important moment."
+   },
+   {
+    "texte": "300 à 500 photos traitées (portraits + groupes)",
+    "texteEn": "300 to 500 edited photos (portraits + groups)",
+    "detail": "Une sélection soignée et retouchée pour des souvenirs inoubliables.",
+    "detailEn": "A careful, retouched selection for unforgettable memories."
+   },
+   {
+    "texte": "Photos par mail + plateforme en ligne privée",
+    "texteEn": "Photos by email + private online platform",
+    "detail": "Pour invités principalement. Accès facile, sécurisé et privé.",
+    "detailEn": "Mainly for your guests. Easy, secure and private access."
+   },
+   {
+    "texte": "Livraison photos sous 1 mois",
+    "texteEn": "Photos delivered within 1 month",
+    "detail": "Vos souvenirs livrés rapidement pour revivre chaque instant.",
+    "detailEn": "Your memories delivered quickly, to relive every moment."
+   }
+  ]
+ },
+ {
+  "cle": "mariage-chic",
+  "nom": "Pack Chic",
+  "nomEn": "Chic package",
+  "pourQui": "L’élégance à chaque instant, des souvenirs d’exception",
+  "pourQuiEn": "Elegance in every moment, exceptional memories",
+  "prix": 1290,
+  "unite": "seance",
+  "famille": "mariage",
+  "recommandee": false,
+  "contenu": [
+   {
+    "texte": "Du matin jusqu’à 22h-23h",
+    "texteEn": "From morning until 10 or 11 pm",
+    "detail": "Une présence complète pour ne rien manquer des moments forts de votre journée.",
+    "detailEn": "Full coverage, so no highlight of your day is missed."
+   },
+   {
+    "texte": "400 à 600 photos traitées (portraits + groupes)",
+    "texteEn": "400 to 600 edited photos (portraits + groups)",
+    "detail": "Une sélection encore plus complète, finement retouchée pour sublimer chaque détail.",
+    "detailEn": "An even fuller selection, finely retouched to bring out every detail."
+   },
+   {
+    "texte": "Photos par mail + plateforme en ligne privée",
+    "texteEn": "Photos by email + private online platform",
+    "detail": "Pour invités principalement. Accès facile, sécurisé et privé.",
+    "detailEn": "Mainly for your guests. Easy, secure and private access."
+   },
+   {
+    "texte": "Photos sur clé USB personnalisée",
+    "texteEn": "Photos on a personalised USB stick",
+    "detail": "Vos souvenirs remis sur une clé USB élégante et personnalisée.",
+    "detailEn": "Your memories on an elegant, personalised USB stick."
+   },
+   {
+    "texte": "Impression photo 20x30 encadrée",
+    "texteEn": "Framed 20x30 photo print",
+    "detail": "Une impression de qualité, encadrée avec soin, pour un souvenir intemporel.",
+    "detailEn": "A quality print, carefully framed, for a timeless keepsake."
+   },
+   {
+    "texte": "Livraison photos sous 2 mois avec photo encadrée",
+    "texteEn": "Photos and framed print delivered within 2 months",
+    "detail": "Vos souvenirs livrés avec attention, dans un délai de 2 mois.",
+    "detailEn": "Your memories delivered with care, within 2 months."
+   }
+  ]
+ },
+ {
+  "cle": "mariage-luxe",
+  "nom": "Pack Luxe",
+  "nomEn": "Luxury package",
+  "pourQui": "L’excellence pour des souvenirs inoubliables",
+  "pourQuiEn": "Excellence for unforgettable memories",
+  "prix": 1490,
+  "unite": "seance",
+  "famille": "mariage",
+  "recommandee": true,
+  "contenu": [
+   {
+    "texte": "Du matin jusqu’à 22h-23h",
+    "texteEn": "From morning until 10 or 11 pm",
+    "detail": "Une présence complète pour ne rien manquer des moments forts de votre journée.",
+    "detailEn": "Full coverage, so no highlight of your day is missed."
+   },
+   {
+    "texte": "400 à 600 photos traitées (portraits + groupes)",
+    "texteEn": "400 to 600 edited photos (portraits + groups)",
+    "detail": "Une sélection encore plus complète, finement retouchée pour sublimer chaque détail.",
+    "detailEn": "An even fuller selection, finely retouched to bring out every detail."
+   },
+   {
+    "texte": "Photos par mail + plateforme en ligne privée",
+    "texteEn": "Photos by email + private online platform",
+    "detail": "Pour invités principalement. Accès facile, sécurisé et privé.",
+    "detailEn": "Mainly for your guests. Easy, secure and private access."
+   },
+   {
+    "texte": "Photos sur clé USB personnalisée",
+    "texteEn": "Photos on a personalised USB stick",
+    "detail": "Vos souvenirs remis sur une clé USB élégante et personnalisée.",
+    "detailEn": "Your memories on an elegant, personalised USB stick."
+   },
+   {
+    "texte": "Album photos personnalisé, 40 à 60 photos",
+    "texteEn": "Personalised photo album, 40 to 60 photos",
+    "detail": "Un album haut de gamme pour revivre les plus beaux moments.",
+    "detailEn": "A high-end album to relive the finest moments."
+   },
+   {
+    "texte": "Impression photo 20x30 encadrée",
+    "texteEn": "Framed 20x30 photo print",
+    "detail": "Une impression de qualité, encadrée avec soin, pour un souvenir intemporel.",
+    "detailEn": "A quality print, carefully framed, for a timeless keepsake."
+   },
+   {
+    "texte": "Livraison photos sous 2 mois",
+    "texteEn": "Photos delivered within 2 months",
+    "detail": "Vos souvenirs livrés avec attention, dans un délai de 2 mois.",
+    "detailEn": "Your memories delivered with care, within 2 months."
+   },
+   {
+    "texte": "Livraison albums, cadre sous 3 mois max",
+    "texteEn": "Albums and frame delivered within 3 months",
+    "detail": "Livraison de vos albums et du cadre sous 3 mois maximum.",
+    "detailEn": "Your albums and frame arrive within 3 months at most."
+   }
+  ]
+ },
+ {
+  "cle": "mariage-prestige",
+  "nom": "Pack Prestige",
+  "nomEn": "Prestige package",
+  "pourQui": "L’excellence absolue, pour des souvenirs inoubliables",
+  "pourQuiEn": "Absolute excellence, for unforgettable memories",
+  "prix": 1890,
+  "unite": "seance",
+  "famille": "mariage",
+  "recommandee": false,
+  "contenu": [
+   {
+    "texte": "Du matin jusqu’à 22h-23h",
+    "texteEn": "From morning until 10 or 11 pm",
+    "detail": "Une présence complète pour ne rien manquer des moments forts de votre journée.",
+    "detailEn": "Full coverage, so no highlight of your day is missed."
+   },
+   {
+    "texte": "500 à 800 photos traitées (portraits + groupes)",
+    "texteEn": "500 to 800 edited photos (portraits + groups)",
+    "detail": "Une sélection encore plus complète, finement retouchée pour sublimer chaque détail.",
+    "detailEn": "An even fuller selection, finely retouched to bring out every detail."
+   },
+   {
+    "texte": "Photos par mail + plateforme en ligne privée",
+    "texteEn": "Photos by email + private online platform",
+    "detail": "Pour invités principalement. Accès facile, sécurisé et privé.",
+    "detailEn": "Mainly for your guests. Easy, secure and private access."
+   },
+   {
+    "texte": "Photos sur clé USB personnalisée",
+    "texteEn": "Photos on a personalised USB stick",
+    "detail": "Vos souvenirs remis sur une clé USB élégante et personnalisée.",
+    "detailEn": "Your memories on an elegant, personalised USB stick."
+   },
+   {
+    "texte": "Album photos personnalisé, 40 à 60 photos",
+    "texteEn": "Personalised photo album, 40 to 60 photos",
+    "detail": "Un album haut de gamme pour revivre les plus beaux moments.",
+    "detailEn": "A high-end album to relive the finest moments."
+   },
+   {
+    "texte": "Impression photo 20x30 encadrée",
+    "texteEn": "Framed 20x30 photo print",
+    "detail": "Une impression de qualité, encadrée avec soin, pour un souvenir intemporel.",
+    "detailEn": "A quality print, carefully framed, for a timeless keepsake."
+   },
+   {
+    "texte": "Livraison photos sous 2 mois",
+    "texteEn": "Photos delivered within 2 months",
+    "detail": "Vos souvenirs livrés avec attention, dans un délai de 2 mois.",
+    "detailEn": "Your memories delivered with care, within 2 months."
+   },
+   {
+    "texte": "Livraison albums, cadre sous 3 mois max",
+    "texteEn": "Albums and frame delivered within 3 months",
+    "detail": "Livraison de vos albums et du cadre sous 3 mois maximum.",
+    "detailEn": "Your albums and frame arrive within 3 months at most."
+   },
+   {
+    "texte": "Une séance « engagement/découverte » en amont",
+    "texteEn": "An “engagement/discovery” session beforehand",
+    "detail": "4h de temps environ, 50 photos traitées minimum.",
+    "detailEn": "Around 4 hours, at least 50 edited photos."
+   }
+  ]
+ },
+ {
+  "cle": "mariage-vip",
+  "nom": "Pack VIP",
+  "nomEn": "VIP package",
+  "pourQui": "L’excellence absolue, pour des souvenirs inoubliables",
+  "pourQuiEn": "Absolute excellence, for unforgettable memories",
+  "prix": 2890,
+  "unite": "seance",
+  "famille": "mariage",
+  "recommandee": false,
+  "contenu": [
+   {
+    "texte": "2e photographe",
+    "texteEn": "Second photographer",
+    "detail": "Plus de moments forts capturés sous tous les angles.",
+    "detailEn": "More highlights captured from every angle."
+   },
+   {
+    "texte": "Du matin jusqu’à 22h-23h",
+    "texteEn": "From morning until 10 or 11 pm",
+    "detail": "Une présence complète pour ne rien manquer des moments forts de votre journée.",
+    "detailEn": "Full coverage, so no highlight of your day is missed."
+   },
+   {
+    "texte": "Jusqu’à 1000 photos traitées (portraits + groupes)",
+    "texteEn": "Up to 1,000 edited photos (portraits + groups)",
+    "detail": "Une sélection encore plus complète, finement retouchée pour sublimer chaque détail.",
+    "detailEn": "An even fuller selection, finely retouched to bring out every detail."
+   },
+   {
+    "texte": "Photos par mail + plateforme en ligne privée",
+    "texteEn": "Photos by email + private online platform",
+    "detail": "Pour invités principalement. Accès facile, sécurisé et privé.",
+    "detailEn": "Mainly for your guests. Easy, secure and private access."
+   },
+   {
+    "texte": "Photos sur clé USB personnalisée",
+    "texteEn": "Photos on a personalised USB stick",
+    "detail": "Vos souvenirs remis sur une clé USB élégante et personnalisée.",
+    "detailEn": "Your memories on an elegant, personalised USB stick."
+   },
+   {
+    "texte": "Album photos personnalisé + livre photos",
+    "texteEn": "Personalised photo album + photo book",
+    "detail": "Un album haut de gamme + un livre photos pour revivre chaque instant.",
+    "detailEn": "A high-end album and a photo book to relive every moment."
+   },
+   {
+    "texte": "2 styles personnalisés avec coffret",
+    "texteEn": "2 personalised styles with presentation box",
+    "detail": "Deux ambiances, deux univers, pour un rendu unique à votre image.",
+    "detailEn": "Two moods, two worlds, for a unique result that reflects you."
+   },
+   {
+    "texte": "Impression photo 20x30 encadrée",
+    "texteEn": "Framed 20x30 photo print",
+    "detail": "Une impression de qualité, encadrée avec soin, pour un souvenir intemporel.",
+    "detailEn": "A quality print, carefully framed, for a timeless keepsake."
+   },
+   {
+    "texte": "Impression photo 21x15 en N&B encadrée",
+    "texteEn": "Framed 21x15 black and white print",
+    "detail": "Un tirage noir & blanc élégant, encadré avec raffinement.",
+    "detailEn": "An elegant black and white print, beautifully framed."
+   },
+   {
+    "texte": "Livraison photos sous 2 mois",
+    "texteEn": "Photos delivered within 2 months",
+    "detail": "Vos souvenirs livrés avec attention, dans un délai de 2 mois.",
+    "detailEn": "Your memories delivered with care, within 2 months."
+   },
+   {
+    "texte": "Livraison albums, cadre et autres goodies (3 mois max)",
+    "texteEn": "Albums, frames and other goodies delivered (3 months max)",
+    "detail": "Livraison de vos albums, cadre et autres goodies sous 3 mois maximum.",
+    "detailEn": "Your albums, frames and other goodies arrive within 3 months at most."
+   },
+   {
+    "texte": "Une séance « engagement/découverte » en amont",
+    "texteEn": "An “engagement/discovery” session beforehand",
+    "detail": "4h de temps environ, 50 photos traitées minimum.",
+    "detailEn": "Around 4 hours, at least 50 edited photos."
+   }
+  ]
+ }
+]

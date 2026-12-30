@@ -1,0 +1,6 @@
+@font-face { font-family: Rubik; src: url('../../fonts/Rubik.woff2') format('woff2'); font-weight: 300 900; font-display: swap; }
+:root {
+  --font-body: Rubik, sans-serif;
+  --style-radius-s: 0; --style-radius-m: 0; --style-radius-l: 0;
+}
+html[data-theme='light'] { --theme-bg: #fff7d6; --theme-text: #232323; --theme-input-bg: #fffdf3; --theme-elevation-0: #fff7d6; --theme-elevation-50: #fbeec0; --theme-elevation-100: #f1e2ae; --theme-elevation-800: #232323; }
