@@ -12,7 +12,7 @@ const emailLocal: EmailAdapter = () => ({
   defaultFromAddress: expediteur,
   defaultFromName: nom,
   sendEmail: async (m) => {
-    const dossier = path.resolve(process.cwd(), 'data/emails')
+    const dossier = path.join(path.resolve(/* turbopackIgnore: true */ process.env.DOSSIER_DONNEES || 'data'), 'emails')
     await fs.mkdir(dossier, { recursive: true })
     const fichier = path.join(dossier, `${new Date().toISOString().replace(/[:.]/g, '-')}-${Math.random().toString(36).slice(2, 6)}.html`)
     await fs.writeFile(fichier, String(m.html || m.text || ''))

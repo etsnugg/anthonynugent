@@ -23,3 +23,7 @@ Node est fourni dans `.outils/`. Avec un Node 22.23.5+ ou 24.22.3+ déjà instal
 - Créer la migration de base de données (`npm run payload migrate:create`).
 - Créer le compte admin avant d'ouvrir le site au public, et placer Cloudflare Access devant `/admin`.
 - Compléter « Coordonnées et mentions légales » dans l'admin.
+
+## Hébergement (Render)
+
+`render.yaml` décrit le serveur et son disque permanent, monté sur `/var/donnees` (base et photos). `serveur/demarrage.mjs` affiche une page d'attente tant que les données ne sont pas sur le disque, puis lance le site. Chaque envoi sur `main` met le site en ligne à jour ; la base et les photos en ligne ne changent pas.

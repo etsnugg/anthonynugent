@@ -3,8 +3,10 @@ import path from 'path'
 import exifr from 'exifr'
 import sharp from 'sharp'
 
-export const DOSSIER_ORIGINAUX = path.resolve(process.cwd(), 'data/photos/originaux')
-export const DOSSIER_ECRAN = path.resolve(process.cwd(), 'data/photos/ecran')
+/** En ligne, DOSSIER_DONNEES pointe vers le disque permanent. */
+export const DOSSIER_DONNEES = path.resolve(/* turbopackIgnore: true */ process.env.DOSSIER_DONNEES || 'data')
+export const DOSSIER_ORIGINAUX = path.join(DOSSIER_DONNEES, 'photos/originaux')
+export const DOSSIER_ECRAN = path.join(DOSSIER_DONNEES, 'photos/ecran')
 export const TAILLES = [640, 1280, 2048] as const
 export const SIGNATURE = '© Anthony Nugent – Etsnugg Corp'
 
